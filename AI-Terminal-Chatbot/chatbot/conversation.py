@@ -1,4 +1,4 @@
-from chatbot.client import client
+from chatbot.client import client   # client = OpenAI( api_key=API_KEY, base_url=BASE_URL )
 from chatbot.storage import (
     save_conversation,
     load_summary,
