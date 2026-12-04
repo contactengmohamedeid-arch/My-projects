@@ -12,3 +12,4 @@ gpt_env/
 venv/
 env/
 *.parquet
+GPT-0.0/how-to-train-your-gpt
