@@ -1,6 +1,7 @@
 """
 config.py -- the single source of truth for every model dimension
 """
+# ENV --> & "F:\Coding\Libraries&env\jabarti_llm\Scripts\Activate.ps1" 
 
 from dataclasses import dataclass 
 
